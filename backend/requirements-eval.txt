@@ -1,0 +1,7 @@
+# Optional, only needed for `python -m app.eval.harness` (F11).
+# Install separately: pip install -r requirements-eval.txt
+# If this fails to build on Windows (missing C++ compiler), see README
+# troubleshooting section — usually fixed by using Python 3.11/3.12 instead
+# of a brand-new Python version, or installing "Build Tools for Visual Studio".
+ragas>=0.2.0
+datasets>=2.19.0

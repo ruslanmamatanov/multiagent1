@@ -1,0 +1,31 @@
+# F14 — Deploy the backend to Render (free tier, no credit card).
+# In the Render dashboard: New -> Blueprint -> point at this repo -> it reads this file.
+# Then set the env vars below (GOOGLE_API_KEY etc.) in the Render dashboard —
+# never commit real keys into this file or the repo.
+services:
+  - type: web
+    name: multi-agent-analyst-backend
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: "pip install -r requirements.txt && python data/make_db.py && python -m app.ingestion"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: LANGFUSE_PUBLIC_KEY
+        sync: false
+      - key: LANGFUSE_SECRET_KEY
+        sync: false
+      - key: LANGFUSE_HOST
+        value: https://cloud.langfuse.com
+      - key: SQL_DB_PATH
+        value: data/company.db
+      - key: VECTOR_COLLECTION
+        value: analyst_docs
+      - key: MEMORY_COLLECTION
+        value: analyst_memory
+    # Render free tier = 512MB RAM. Gemini embeddings are API calls (no local
+    # model loaded), so this fits comfortably — see Watch out note in the guide.

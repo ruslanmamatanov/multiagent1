@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+backend/data/qdrant_local/
+node_modules/
+.next/
+.DS_Store
+*.egg-info/

@@ -1,0 +1,50 @@
+[
+  {
+    "question": "How many customers are in the APAC region?",
+    "reference": "There are 49 customers in the APAC region."
+  },
+  {
+    "question": "How many customers have churned in APAC, and why?",
+    "reference": "15 APAC customers have churned. Exit interviews cite cheaper local competitors, slow page loads from the single US data center, and lack of local-language onboarding support as the main causes."
+  },
+  {
+    "question": "Which region has the lowest churn count?",
+    "reference": "Europe has the lowest churn count, with 6 churned customers."
+  },
+  {
+    "question": "What is the price of the Growth plan?",
+    "reference": "The Growth plan is $99/month."
+  },
+  {
+    "question": "Why does Latin America have high churn?",
+    "reference": "Currency volatility on USD-priced annual contracts and a higher rate of payment/card declines drive Latin America churn."
+  },
+  {
+    "question": "How many total customers are there across all regions?",
+    "reference": "There are 200 total customers."
+  },
+  {
+    "question": "What features does the Enterprise plan include?",
+    "reference": "Enterprise ($349/month) includes SSO, dedicated support, custom contracts, and an uptime SLA."
+  },
+  {
+    "question": "Why does the Enterprise tier churn less than other tiers?",
+    "reference": "Multi-year contracts and deeper integration into customer workflows raise switching costs for Enterprise customers."
+  },
+  {
+    "question": "What is the average monthly price across all three plans?",
+    "reference": "The average of $29, $99, and $349 is about $159."
+  },
+  {
+    "question": "How many invoices were marked unpaid?",
+    "reference": "A small number of invoices are unpaid — roughly 3% of all invoices, based on the generated failure rate."
+  },
+  {
+    "question": "What recommended action addresses APAC latency issues?",
+    "reference": "Adding a regional edge/CDN presence for APAC is recommended to cut latency."
+  },
+  {
+    "question": "Do annual contracts get a discount, and how much?",
+    "reference": "Yes, annual contracts get a 15% discount and are billed in USD by default."
+  }
+]
